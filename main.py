@@ -1,2 +1,4 @@
 print("Hello world")
-print("paris est magique dev A")
+e=2
+if e==2:
+	print("paris est magique dev A (et dev B)")
